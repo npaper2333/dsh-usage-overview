@@ -328,14 +328,11 @@ window.__ModuleLoader__.load({
       const lightHover = mixHexColor(base, '#FFFFFF', 0.22)
       const lightTint = mixHexColor(base, '#FFFFFF', 0.86)
       const darkTint = mixHexColor(base, '#16161C', 0.80)
-      const lightInputTint = mixHexColor(base, '#FFFFFF', 0.92)
-      const darkInputTint = mixHexColor(base, '#16161C', 0.86)
       const lightShimmer = mixHexColor(base, '#000000', 0.25)
       const darkShimmer = mixHexColor(base, '#FFFFFF', 0.42)
       return {
         '--dsw-alias-state-business-primary': { light: lightPrimary, dark: darkPrimary },
         '--dsw-alias-state-business-tertiary': { light: lightTint, dark: darkTint },
-        '--dsw-specific-input-major': { light: lightInputTint, dark: darkInputTint },
         '--dsw-alias-button-info-fill': { light: base, dark: darkPrimary },
         '--dsw-alias-button-info-hover': { light: lightHover, dark: base },
         '--dsw-alias-link': { light: base, dark: darkPrimary },

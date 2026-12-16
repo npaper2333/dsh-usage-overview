@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Usage overview",
+    "description": "Reads local DSH session logs to show a GitHub-style yearly heatmap of daily tokens, estimated cost and sessions, with live hover details; the chosen theme colour also recolours blue accents across DSH.",
+    "detail": "docs/DETAIL.md"
+  }
+}

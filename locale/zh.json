@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "用量总览",
+    "description": "只读本机 DSH 会话记录，用一张 GitHub 风格年度每日热力图展示 Token 用量、估算费用与会话数；悬停实时更新下方明细，主题色同时应用到整个 DSH 的蓝色强调元素。",
+    "detail": "docs/DETAIL.md"
+  }
+}
